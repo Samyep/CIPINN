@@ -1,0 +1,67 @@
+{
+  "description": "Buckley-Leverett equation, M = 1/4.",
+  "problem": {
+    "name": "buckley_leverett",
+    "M": 0.25,
+    "t_final": 0.8
+  },
+  "model": {
+    "architecture": "shared",
+    "state_hidden": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "activation": "tanh",
+    "normalize_inputs": false
+  },
+  "loss": {
+    "lambda_ibc": 1.0,
+    "lambda_phy": 1.0,
+    "lambda_cpl": 1.0,
+    "lambda_ent": 0.01,
+    "lambda_str": 0.0
+  },
+  "sampling": {
+    "n_collocation": 40000,
+    "n_initial": 170,
+    "n_boundary": 130,
+    "method": "lhs",
+    "include_ibc_in_collocation": true
+  },
+  "stages": [
+    {
+      "name": "adam",
+      "optimizer": "adam",
+      "steps": 10000,
+      "lr": 0.001,
+      "clip_grad_norm": 10.0
+    },
+    {
+      "name": "lbfgs",
+      "optimizer": "lbfgs",
+      "lr": 1.0,
+      "max_iter": 50000,
+      "max_eval": 50000,
+      "history_size": 50,
+      "tolerance_grad": 1e-05,
+      "tolerance_change": 2.220446049250313e-16,
+      "line_search_fn": "strong_wolfe"
+    }
+  ],
+  "evaluation": {
+    "grid": {
+      "nt": 81,
+      "nx": 255
+    }
+  },
+  "log_every": 200,
+  "seed": 0
+}

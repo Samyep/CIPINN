@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use CI-PINN in research, please cite the paper."
+type: software
+title: "CI-PINN: Coupled Integral PINN for Discontinuity"
+authors:
+  - family-names: Wang
+    given-names: Yeping
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Samyep/CIPINN"
+preferred-citation:
+  type: conference-paper
+  title: "Coupled Integral PINN for Discontinuity"
+  authors:
+    - family-names: Wang
+      given-names: Yeping
+    - family-names: Yang
+      given-names: Shihao
+  collection-title: "Advances in Neural Information Processing Systems (NeurIPS 2026)"
+  conference:
+    name: "40th Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2411.11276"
+      description: "arXiv preprint"

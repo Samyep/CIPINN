@@ -1,0 +1,145 @@
+benchmark,variable,region,metric,method,value
+Sod,"mean(u,p,rho)",Global,L1,CI-PINN,6.77
+Sod,"mean(u,p,rho)",Global,L1,cvPINN,11.84
+Sod,"mean(u,p,rho)",Global,L1,IPINN,360.28
+Sod,"mean(u,p,rho)",Global,L1,Modified MLP,143.78
+Sod,"mean(u,p,rho)",Global,L1,Causal,203.26
+Sod,"mean(u,p,rho)",Global,L1,RWF,140.32
+Sod,"mean(u,p,rho)",Global,L1,Adaptive LR,180.60
+Sod,"mean(u,p,rho)",Global,L1,Vanilla PINN,209.07
+Sod,"mean(u,p,rho)",Global,L2,CI-PINN,25.94
+Sod,"mean(u,p,rho)",Global,L2,cvPINN,32.04
+Sod,"mean(u,p,rho)",Global,L2,IPINN,558.38
+Sod,"mean(u,p,rho)",Global,L2,Modified MLP,201.35
+Sod,"mean(u,p,rho)",Global,L2,Causal,369.30
+Sod,"mean(u,p,rho)",Global,L2,RWF,200.31
+Sod,"mean(u,p,rho)",Global,L2,Adaptive LR,255.16
+Sod,"mean(u,p,rho)",Global,L2,Vanilla PINN,392.55
+Sod,"mean(u,p,rho)",Global,Linf,CI-PINN,946.43
+Sod,"mean(u,p,rho)",Global,Linf,cvPINN,1131.47
+Sod,"mean(u,p,rho)",Global,Linf,IPINN,4378.85
+Sod,"mean(u,p,rho)",Global,Linf,Modified MLP,927.25
+Sod,"mean(u,p,rho)",Global,Linf,Causal,1210.98
+Sod,"mean(u,p,rho)",Global,Linf,RWF,1094.87
+Sod,"mean(u,p,rho)",Global,Linf,Adaptive LR,1005.75
+Sod,"mean(u,p,rho)",Global,Linf,Vanilla PINN,952.66
+Sod,"mean(u,p,rho)",Shock,L1,CI-PINN,15.36
+Sod,"mean(u,p,rho)",Shock,L1,cvPINN,30.79
+Sod,"mean(u,p,rho)",Shock,L1,IPINN,534.18
+Sod,"mean(u,p,rho)",Shock,L1,Modified MLP,277.17
+Sod,"mean(u,p,rho)",Shock,L1,Causal,387.46
+Sod,"mean(u,p,rho)",Shock,L1,RWF,281.46
+Sod,"mean(u,p,rho)",Shock,L1,Adaptive LR,267.74
+Sod,"mean(u,p,rho)",Shock,L1,Vanilla PINN,327.86
+Sod,"mean(u,p,rho)",Shock,L2,CI-PINN,49.84
+Sod,"mean(u,p,rho)",Shock,L2,cvPINN,61.07
+Sod,"mean(u,p,rho)",Shock,L2,IPINN,698.27
+Sod,"mean(u,p,rho)",Shock,L2,Modified MLP,324.45
+Sod,"mean(u,p,rho)",Shock,L2,Causal,523.87
+Sod,"mean(u,p,rho)",Shock,L2,RWF,330.20
+Sod,"mean(u,p,rho)",Shock,L2,Adaptive LR,321.00
+Sod,"mean(u,p,rho)",Shock,L2,Vanilla PINN,465.65
+Sod,"mean(u,p,rho)",Shock,Linf,CI-PINN,946.43
+Sod,"mean(u,p,rho)",Shock,Linf,cvPINN,1131.47
+Sod,"mean(u,p,rho)",Shock,Linf,IPINN,3994.40
+Sod,"mean(u,p,rho)",Shock,Linf,Modified MLP,927.25
+Sod,"mean(u,p,rho)",Shock,Linf,Causal,1199.11
+Sod,"mean(u,p,rho)",Shock,Linf,RWF,1094.87
+Sod,"mean(u,p,rho)",Shock,Linf,Adaptive LR,1005.75
+Sod,"mean(u,p,rho)",Shock,Linf,Vanilla PINN,952.61
+Sod,"mean(u,p,rho)",Rarefaction,L1,CI-PINN,42.93
+Sod,"mean(u,p,rho)",Rarefaction,L1,cvPINN,46.35
+Sod,"mean(u,p,rho)",Rarefaction,L1,IPINN,660.08
+Sod,"mean(u,p,rho)",Rarefaction,L1,Modified MLP,171.76
+Sod,"mean(u,p,rho)",Rarefaction,L1,Causal,217.06
+Sod,"mean(u,p,rho)",Rarefaction,L1,RWF,155.16
+Sod,"mean(u,p,rho)",Rarefaction,L1,Adaptive LR,297.09
+Sod,"mean(u,p,rho)",Rarefaction,L1,Vanilla PINN,480.75
+Sod,"mean(u,p,rho)",Rarefaction,L2,CI-PINN,76.78
+Sod,"mean(u,p,rho)",Rarefaction,L2,cvPINN,80.73
+Sod,"mean(u,p,rho)",Rarefaction,L2,IPINN,714.11
+Sod,"mean(u,p,rho)",Rarefaction,L2,Modified MLP,213.95
+Sod,"mean(u,p,rho)",Rarefaction,L2,Causal,264.37
+Sod,"mean(u,p,rho)",Rarefaction,L2,RWF,192.64
+Sod,"mean(u,p,rho)",Rarefaction,L2,Adaptive LR,358.06
+Sod,"mean(u,p,rho)",Rarefaction,L2,Vanilla PINN,560.09
+Sod,"mean(u,p,rho)",Rarefaction,Linf,CI-PINN,810.77
+Sod,"mean(u,p,rho)",Rarefaction,Linf,cvPINN,865.67
+Sod,"mean(u,p,rho)",Rarefaction,Linf,IPINN,1616.80
+Sod,"mean(u,p,rho)",Rarefaction,Linf,Modified MLP,927.25
+Sod,"mean(u,p,rho)",Rarefaction,Linf,Causal,1039.96
+Sod,"mean(u,p,rho)",Rarefaction,Linf,RWF,894.10
+Sod,"mean(u,p,rho)",Rarefaction,Linf,Adaptive LR,1005.75
+Sod,"mean(u,p,rho)",Rarefaction,Linf,Vanilla PINN,952.61
+Lax,"mean(u,p,rho)",Global,L2,CI-PINN,55.89
+Lax,"mean(u,p,rho)",Global,L2,cvPINN,283.63
+Lax,"mean(u,p,rho)",Global,L2,IPINN,789.22
+Lax,"mean(u,p,rho)",Global,L2,Modified MLP,389.87
+Lax,"mean(u,p,rho)",Global,L2,Causal,404.06
+Lax,"mean(u,p,rho)",Global,L2,RWF,421.49
+Lax,"mean(u,p,rho)",Global,L2,Adaptive LR,383.89
+Lax,"mean(u,p,rho)",Global,L2,Vanilla PINN,934.97
+Lax,"mean(u,p,rho)",Global,L1,CI-PINN,16.18
+Lax,"mean(u,p,rho)",Global,L1,cvPINN,142.00
+Lax,"mean(u,p,rho)",Global,L1,IPINN,600.62
+Lax,"mean(u,p,rho)",Global,L1,Modified MLP,245.62
+Lax,"mean(u,p,rho)",Global,L1,Causal,237.60
+Lax,"mean(u,p,rho)",Global,L1,RWF,249.23
+Lax,"mean(u,p,rho)",Global,L1,Adaptive LR,286.91
+Lax,"mean(u,p,rho)",Global,L1,Vanilla PINN,828.75
+Lax,"mean(u,p,rho)",Global,Linf,CI-PINN,1379.37
+Lax,"mean(u,p,rho)",Global,Linf,cvPINN,1630.57
+Lax,"mean(u,p,rho)",Global,Linf,IPINN,2091.30
+Lax,"mean(u,p,rho)",Global,Linf,Modified MLP,1504.43
+Lax,"mean(u,p,rho)",Global,Linf,Causal,1301.50
+Lax,"mean(u,p,rho)",Global,Linf,RWF,1519.53
+Lax,"mean(u,p,rho)",Global,Linf,Adaptive LR,1388.93
+Lax,"mean(u,p,rho)",Global,Linf,Vanilla PINN,1738.78
+Lax,"mean(u,p,rho)",Shock,L2,CI-PINN,111.55
+Lax,"mean(u,p,rho)",Shock,L2,cvPINN,492.82
+Lax,"mean(u,p,rho)",Shock,L2,IPINN,1061.01
+Lax,"mean(u,p,rho)",Shock,L2,Modified MLP,647.21
+Lax,"mean(u,p,rho)",Shock,L2,Causal,652.92
+Lax,"mean(u,p,rho)",Shock,L2,RWF,700.78
+Lax,"mean(u,p,rho)",Shock,L2,Adaptive LR,551.16
+Lax,"mean(u,p,rho)",Shock,L2,Vanilla PINN,1152.93
+Lax,"mean(u,p,rho)",Shock,L1,CI-PINN,32.01
+Lax,"mean(u,p,rho)",Shock,L1,cvPINN,282.83
+Lax,"mean(u,p,rho)",Shock,L1,IPINN,646.66
+Lax,"mean(u,p,rho)",Shock,L1,Modified MLP,497.16
+Lax,"mean(u,p,rho)",Shock,L1,Causal,451.16
+Lax,"mean(u,p,rho)",Shock,L1,RWF,529.35
+Lax,"mean(u,p,rho)",Shock,L1,Adaptive LR,454.78
+Lax,"mean(u,p,rho)",Shock,L1,Vanilla PINN,963.47
+Lax,"mean(u,p,rho)",Shock,Linf,CI-PINN,1279.37
+Lax,"mean(u,p,rho)",Shock,Linf,cvPINN,1630.57
+Lax,"mean(u,p,rho)",Shock,Linf,IPINN,2091.30
+Lax,"mean(u,p,rho)",Shock,Linf,Modified MLP,1443.45
+Lax,"mean(u,p,rho)",Shock,Linf,Causal,1301.50
+Lax,"mean(u,p,rho)",Shock,Linf,RWF,1519.52
+Lax,"mean(u,p,rho)",Shock,Linf,Adaptive LR,1388.93
+Lax,"mean(u,p,rho)",Shock,Linf,Vanilla PINN,1736.84
+Lax,"mean(u,p,rho)",Rarefaction,L2,CI-PINN,168.17
+Lax,"mean(u,p,rho)",Rarefaction,L2,cvPINN,315.61
+Lax,"mean(u,p,rho)",Rarefaction,L2,IPINN,532.36
+Lax,"mean(u,p,rho)",Rarefaction,L2,Modified MLP,569.93
+Lax,"mean(u,p,rho)",Rarefaction,L2,Causal,362.03
+Lax,"mean(u,p,rho)",Rarefaction,L2,RWF,652.61
+Lax,"mean(u,p,rho)",Rarefaction,L2,Adaptive LR,480.68
+Lax,"mean(u,p,rho)",Rarefaction,L2,Vanilla PINN,904.31
+Lax,"mean(u,p,rho)",Rarefaction,L1,CI-PINN,55.74
+Lax,"mean(u,p,rho)",Rarefaction,L1,cvPINN,260.51
+Lax,"mean(u,p,rho)",Rarefaction,L1,IPINN,309.37
+Lax,"mean(u,p,rho)",Rarefaction,L1,Modified MLP,488.70
+Lax,"mean(u,p,rho)",Rarefaction,L1,Causal,266.65
+Lax,"mean(u,p,rho)",Rarefaction,L1,RWF,557.61
+Lax,"mean(u,p,rho)",Rarefaction,L1,Adaptive LR,443.96
+Lax,"mean(u,p,rho)",Rarefaction,L1,Vanilla PINN,835.90
+Lax,"mean(u,p,rho)",Rarefaction,Linf,CI-PINN,1379.37
+Lax,"mean(u,p,rho)",Rarefaction,Linf,cvPINN,1171.21
+Lax,"mean(u,p,rho)",Rarefaction,Linf,IPINN,2091.30
+Lax,"mean(u,p,rho)",Rarefaction,Linf,Modified MLP,1504.43
+Lax,"mean(u,p,rho)",Rarefaction,Linf,Causal,1301.50
+Lax,"mean(u,p,rho)",Rarefaction,Linf,RWF,1406.87
+Lax,"mean(u,p,rho)",Rarefaction,Linf,Adaptive LR,1388.93
+Lax,"mean(u,p,rho)",Rarefaction,Linf,Vanilla PINN,1452.58

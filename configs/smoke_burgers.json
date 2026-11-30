@@ -1,0 +1,65 @@
+{
+  "description": "Pipeline check on the Burgers square wave.",
+  "problem": {
+    "name": "burgers",
+    "t_final": 1.0
+  },
+  "model": {
+    "architecture": "two_networks",
+    "state_hidden": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "potential_hidden": [
+      24,
+      24,
+      24,
+      24
+    ]
+  },
+  "loss": {
+    "lambda_ibc": 1.0,
+    "lambda_phy": 1.0,
+    "lambda_cpl": 1.0,
+    "lambda_ent": 0.01,
+    "lambda_str": 0.01,
+    "mask_k": 1.0
+  },
+  "sampling": {
+    "n_collocation": 3000,
+    "n_initial": 200,
+    "n_boundary": 100,
+    "method": "lhs",
+    "include_ibc_in_collocation": true
+  },
+  "stages": [
+    {
+      "name": "adam",
+      "optimizer": "adam",
+      "steps": 500,
+      "lr": 0.002
+    },
+    {
+      "name": "lbfgs",
+      "optimizer": "lbfgs",
+      "lr": 1.0,
+      "max_iter": 100,
+      "history_size": 50,
+      "tolerance_grad": 1e-07,
+      "tolerance_change": 2.220446049250313e-16,
+      "max_eval": 130,
+      "repeats": 5
+    }
+  ],
+  "evaluation": {
+    "grid": {
+      "nt": 100,
+      "nx": 255,
+      "t_start": 0.01
+    }
+  },
+  "log_every": 100,
+  "seed": 0
+}

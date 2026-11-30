@@ -1,0 +1,433 @@
+benchmark,variable,region,metric,method,value
+Sod,u,Global,L2,CI-PINN,20.68
+Sod,u,Global,L2,cvPINN,20.94
+Sod,u,Global,L2,IPINN,243.46
+Sod,u,Global,L2,Modified MLP,206.73
+Sod,u,Global,L2,Causal,226.93
+Sod,u,Global,L2,RWF,209.91
+Sod,u,Global,L2,Adaptive LR,149.47
+Sod,u,Global,L2,Vanilla PINN,243.91
+Sod,u,Global,L1,CI-PINN,4.42
+Sod,u,Global,L1,cvPINN,6.86
+Sod,u,Global,L1,IPINN,138.43
+Sod,u,Global,L1,Modified MLP,147.04
+Sod,u,Global,L1,Causal,126.42
+Sod,u,Global,L1,RWF,147.20
+Sod,u,Global,L1,Adaptive LR,113.01
+Sod,u,Global,L1,Vanilla PINN,133.38
+Sod,u,Global,Linf,CI-PINN,412.73
+Sod,u,Global,Linf,cvPINN,443.43
+Sod,u,Global,Linf,IPINN,689.79
+Sod,u,Global,Linf,Modified MLP,695.54
+Sod,u,Global,Linf,Causal,638.42
+Sod,u,Global,Linf,RWF,790.95
+Sod,u,Global,Linf,Adaptive LR,407.81
+Sod,u,Global,Linf,Vanilla PINN,464.31
+Sod,u,Shock,L2,CI-PINN,45.02
+Sod,u,Shock,L2,cvPINN,44.92
+Sod,u,Shock,L2,IPINN,316.16
+Sod,u,Shock,L2,Modified MLP,361.16
+Sod,u,Shock,L2,Causal,218.41
+Sod,u,Shock,L2,RWF,376.38
+Sod,u,Shock,L2,Adaptive LR,212.58
+Sod,u,Shock,L2,Vanilla PINN,314.88
+Sod,u,Shock,L1,CI-PINN,12.99
+Sod,u,Shock,L1,cvPINN,22.15
+Sod,u,Shock,L1,IPINN,218.10
+Sod,u,Shock,L1,Modified MLP,313.58
+Sod,u,Shock,L1,Causal,155.21
+Sod,u,Shock,L1,RWF,326.31
+Sod,u,Shock,L1,Adaptive LR,189.30
+Sod,u,Shock,L1,Vanilla PINN,214.45
+Sod,u,Shock,Linf,CI-PINN,412.73
+Sod,u,Shock,Linf,cvPINN,443.43
+Sod,u,Shock,Linf,IPINN,689.79
+Sod,u,Shock,Linf,Modified MLP,695.54
+Sod,u,Shock,Linf,Causal,602.79
+Sod,u,Shock,Linf,RWF,790.95
+Sod,u,Shock,Linf,Adaptive LR,407.81
+Sod,u,Shock,Linf,Vanilla PINN,464.31
+Sod,u,Rarefaction,L2,CI-PINN,57.97
+Sod,u,Rarefaction,L2,cvPINN,53.44
+Sod,u,Rarefaction,L2,IPINN,275.83
+Sod,u,Rarefaction,L2,Modified MLP,150.17
+Sod,u,Rarefaction,L2,Causal,96.94
+Sod,u,Rarefaction,L2,RWF,90.91
+Sod,u,Rarefaction,L2,Adaptive LR,195.19
+Sod,u,Rarefaction,L2,Vanilla PINN,274.90
+Sod,u,Rarefaction,L1,CI-PINN,24.80
+Sod,u,Rarefaction,L1,cvPINN,26.03
+Sod,u,Rarefaction,L1,IPINN,232.65
+Sod,u,Rarefaction,L1,Modified MLP,110.49
+Sod,u,Rarefaction,L1,Causal,76.96
+Sod,u,Rarefaction,L1,RWF,72.44
+Sod,u,Rarefaction,L1,Adaptive LR,163.70
+Sod,u,Rarefaction,L1,Vanilla PINN,232.01
+Sod,u,Rarefaction,Linf,CI-PINN,412.73
+Sod,u,Rarefaction,Linf,cvPINN,443.43
+Sod,u,Rarefaction,Linf,IPINN,559.87
+Sod,u,Rarefaction,Linf,Modified MLP,695.54
+Sod,u,Rarefaction,Linf,Causal,418.82
+Sod,u,Rarefaction,Linf,RWF,188.65
+Sod,u,Rarefaction,Linf,Adaptive LR,407.81
+Sod,u,Rarefaction,Linf,Vanilla PINN,464.31
+Sod,p,Global,L2,CI-PINN,30.75
+Sod,p,Global,L2,cvPINN,37.32
+Sod,p,Global,L2,IPINN,435.16
+Sod,p,Global,L2,Modified MLP,214.04
+Sod,p,Global,L2,Causal,388.12
+Sod,p,Global,L2,RWF,205.84
+Sod,p,Global,L2,Adaptive LR,387.37
+Sod,p,Global,L2,Vanilla PINN,508.67
+Sod,p,Global,L1,CI-PINN,8.24
+Sod,p,Global,L1,cvPINN,14.78
+Sod,p,Global,L1,IPINN,268.63
+Sod,p,Global,L1,Modified MLP,152.58
+Sod,p,Global,L1,Causal,223.48
+Sod,p,Global,L1,RWF,141.56
+Sod,p,Global,L1,Adaptive LR,258.91
+Sod,p,Global,L1,Vanilla PINN,270.93
+Sod,p,Global,Linf,CI-PINN,1213.53
+Sod,p,Global,Linf,cvPINN,1517.11
+Sod,p,Global,Linf,IPINN,6311.43
+Sod,p,Global,Linf,Modified MLP,995.76
+Sod,p,Global,Linf,Causal,1297.68
+Sod,p,Global,Linf,RWF,1016.46
+Sod,p,Global,Linf,Adaptive LR,1451.26
+Sod,p,Global,Linf,Vanilla PINN,1322.80
+Sod,p,Shock,L2,CI-PINN,61.12
+Sod,p,Shock,L2,cvPINN,74.45
+Sod,p,Shock,L2,IPINN,462.70
+Sod,p,Shock,L2,Modified MLP,343.41
+Sod,p,Shock,L2,Causal,540.51
+Sod,p,Shock,L2,RWF,340.50
+Sod,p,Shock,L2,Adaptive LR,457.73
+Sod,p,Shock,L2,Vanilla PINN,502.94
+Sod,p,Shock,L1,CI-PINN,18.37
+Sod,p,Shock,L1,cvPINN,38.80
+Sod,p,Shock,L1,IPINN,334.03
+Sod,p,Shock,L1,Modified MLP,288.09
+Sod,p,Shock,L1,Causal,382.49
+Sod,p,Shock,L1,RWF,280.34
+Sod,p,Shock,L1,Adaptive LR,360.26
+Sod,p,Shock,L1,Vanilla PINN,336.94
+Sod,p,Shock,Linf,CI-PINN,1213.53
+Sod,p,Shock,Linf,cvPINN,1517.11
+Sod,p,Shock,Linf,IPINN,5158.10
+Sod,p,Shock,Linf,Modified MLP,995.76
+Sod,p,Shock,Linf,Causal,1297.68
+Sod,p,Shock,Linf,RWF,1016.46
+Sod,p,Shock,Linf,Adaptive LR,1451.26
+Sod,p,Shock,Linf,Vanilla PINN,1322.65
+Sod,p,Rarefaction,L2,CI-PINN,92.06
+Sod,p,Rarefaction,L2,cvPINN,94.89
+Sod,p,Rarefaction,L2,IPINN,358.70
+Sod,p,Rarefaction,L2,Modified MLP,282.70
+Sod,p,Rarefaction,L2,Causal,297.40
+Sod,p,Rarefaction,L2,RWF,273.91
+Sod,p,Rarefaction,L2,Adaptive LR,585.86
+Sod,p,Rarefaction,L2,Vanilla PINN,795.28
+Sod,p,Rarefaction,L1,CI-PINN,55.51
+Sod,p,Rarefaction,L1,cvPINN,58.92
+Sod,p,Rarefaction,L1,IPINN,296.01
+Sod,p,Rarefaction,L1,Modified MLP,237.44
+Sod,p,Rarefaction,L1,Causal,248.81
+Sod,p,Rarefaction,L1,RWF,229.05
+Sod,p,Rarefaction,L1,Adaptive LR,482.13
+Sod,p,Rarefaction,L1,Vanilla PINN,685.69
+Sod,p,Rarefaction,Linf,CI-PINN,806.56
+Sod,p,Rarefaction,Linf,cvPINN,719.72
+Sod,p,Rarefaction,Linf,IPINN,956.57
+Sod,p,Rarefaction,Linf,Modified MLP,995.76
+Sod,p,Rarefaction,Linf,Causal,1144.46
+Sod,p,Rarefaction,Linf,RWF,1016.46
+Sod,p,Rarefaction,Linf,Adaptive LR,1451.26
+Sod,p,Rarefaction,Linf,Vanilla PINN,1322.63
+Sod,rho,Global,L2,CI-PINN,26.40
+Sod,rho,Global,L2,cvPINN,37.87
+Sod,rho,Global,L2,IPINN,996.53
+Sod,rho,Global,L2,Modified MLP,183.28
+Sod,rho,Global,L2,Causal,492.86
+Sod,rho,Global,L2,RWF,185.19
+Sod,rho,Global,L2,Adaptive LR,228.64
+Sod,rho,Global,L2,Vanilla PINN,425.07
+Sod,rho,Global,L1,CI-PINN,7.64
+Sod,rho,Global,L1,cvPINN,13.89
+Sod,rho,Global,L1,IPINN,673.78
+Sod,rho,Global,L1,Modified MLP,131.72
+Sod,rho,Global,L1,Causal,259.88
+Sod,rho,Global,L1,RWF,132.21
+Sod,rho,Global,L1,Adaptive LR,169.88
+Sod,rho,Global,L1,Vanilla PINN,222.89
+Sod,rho,Global,Linf,CI-PINN,1213.02
+Sod,rho,Global,Linf,cvPINN,1433.86
+Sod,rho,Global,Linf,IPINN,6135.32
+Sod,rho,Global,Linf,Modified MLP,1090.46
+Sod,rho,Global,Linf,Causal,1696.85
+Sod,rho,Global,Linf,RWF,1477.19
+Sod,rho,Global,Linf,Adaptive LR,1158.17
+Sod,rho,Global,Linf,Vanilla PINN,1070.88
+Sod,rho,Shock,L2,CI-PINN,43.38
+Sod,rho,Shock,L2,cvPINN,63.85
+Sod,rho,Shock,L2,IPINN,1315.96
+Sod,rho,Shock,L2,Modified MLP,268.77
+Sod,rho,Shock,L2,Causal,812.70
+Sod,rho,Shock,L2,RWF,273.72
+Sod,rho,Shock,L2,Adaptive LR,292.70
+Sod,rho,Shock,L2,Vanilla PINN,579.14
+Sod,rho,Shock,L1,CI-PINN,14.71
+Sod,rho,Shock,L1,cvPINN,31.41
+Sod,rho,Shock,L1,IPINN,1050.42
+Sod,rho,Shock,L1,Modified MLP,229.84
+Sod,rho,Shock,L1,Causal,624.69
+Sod,rho,Shock,L1,RWF,237.73
+Sod,rho,Shock,L1,Adaptive LR,253.67
+Sod,rho,Shock,L1,Vanilla PINN,432.20
+Sod,rho,Shock,Linf,CI-PINN,1213.02
+Sod,rho,Shock,Linf,cvPINN,1433.86
+Sod,rho,Shock,Linf,IPINN,6135.32
+Sod,rho,Shock,Linf,Modified MLP,1090.46
+Sod,rho,Shock,Linf,Causal,1696.85
+Sod,rho,Shock,Linf,RWF,1477.19
+Sod,rho,Shock,Linf,Adaptive LR,1158.17
+Sod,rho,Shock,Linf,Vanilla PINN,1070.88
+Sod,rho,Rarefaction,L2,CI-PINN,80.32
+Sod,rho,Rarefaction,L2,cvPINN,93.87
+Sod,rho,Rarefaction,L2,IPINN,1507.81
+Sod,rho,Rarefaction,L2,Modified MLP,208.97
+Sod,rho,Rarefaction,L2,Causal,398.77
+Sod,rho,Rarefaction,L2,RWF,213.09
+Sod,rho,Rarefaction,L2,Adaptive LR,293.12
+Sod,rho,Rarefaction,L2,Vanilla PINN,610.09
+Sod,rho,Rarefaction,L1,CI-PINN,48.48
+Sod,rho,Rarefaction,L1,cvPINN,54.09
+Sod,rho,Rarefaction,L1,IPINN,1451.58
+Sod,rho,Rarefaction,L1,Modified MLP,167.36
+Sod,rho,Rarefaction,L1,Causal,325.41
+Sod,rho,Rarefaction,L1,RWF,163.99
+Sod,rho,Rarefaction,L1,Adaptive LR,245.43
+Sod,rho,Rarefaction,L1,Vanilla PINN,524.54
+Sod,rho,Rarefaction,Linf,CI-PINN,1213.02
+Sod,rho,Rarefaction,Linf,cvPINN,1433.86
+Sod,rho,Rarefaction,Linf,IPINN,3333.95
+Sod,rho,Rarefaction,Linf,Modified MLP,1090.46
+Sod,rho,Rarefaction,Linf,Causal,1556.61
+Sod,rho,Rarefaction,Linf,RWF,1477.19
+Sod,rho,Rarefaction,Linf,Adaptive LR,1158.17
+Sod,rho,Rarefaction,Linf,Vanilla PINN,1070.88
+Lax,u,Global,L2,CI-PINN,44.13
+Lax,u,Global,L2,cvPINN,282.17
+Lax,u,Global,L2,IPINN,629.87
+Lax,u,Global,L2,Modified MLP,410.98
+Lax,u,Global,L2,Causal,298.65
+Lax,u,Global,L2,RWF,443.50
+Lax,u,Global,L2,Adaptive LR,453.70
+Lax,u,Global,L2,Vanilla PINN,887.05
+Lax,u,Global,L1,CI-PINN,16.28
+Lax,u,Global,L1,cvPINN,158.04
+Lax,u,Global,L1,IPINN,496.63
+Lax,u,Global,L1,Modified MLP,285.26
+Lax,u,Global,L1,Causal,149.48
+Lax,u,Global,L1,RWF,282.50
+Lax,u,Global,L1,Adaptive LR,372.99
+Lax,u,Global,L1,Vanilla PINN,747.72
+Lax,u,Global,Linf,CI-PINN,1457.08
+Lax,u,Global,Linf,cvPINN,1736.74
+Lax,u,Global,Linf,IPINN,1385.39
+Lax,u,Global,Linf,Modified MLP,1535.63
+Lax,u,Global,Linf,Causal,1326.55
+Lax,u,Global,Linf,RWF,1523.94
+Lax,u,Global,Linf,Adaptive LR,1084.90
+Lax,u,Global,Linf,Vanilla PINN,1318.13
+Lax,u,Shock,L2,CI-PINN,83.66
+Lax,u,Shock,L2,cvPINN,452.16
+Lax,u,Shock,L2,IPINN,776.69
+Lax,u,Shock,L2,Modified MLP,644.51
+Lax,u,Shock,L2,Causal,568.98
+Lax,u,Shock,L2,RWF,719.75
+Lax,u,Shock,L2,Adaptive LR,610.56
+Lax,u,Shock,L2,Vanilla PINN,930.47
+Lax,u,Shock,L1,CI-PINN,22.13
+Lax,u,Shock,L1,cvPINN,255.35
+Lax,u,Shock,L1,IPINN,694.10
+Lax,u,Shock,L1,Modified MLP,553.33
+Lax,u,Shock,L1,Causal,360.00
+Lax,u,Shock,L1,RWF,580.34
+Lax,u,Shock,L1,Adaptive LR,564.90
+Lax,u,Shock,L1,Vanilla PINN,752.99
+Lax,u,Shock,Linf,CI-PINN,1157.08
+Lax,u,Shock,Linf,cvPINN,1736.74
+Lax,u,Shock,Linf,IPINN,1385.39
+Lax,u,Shock,Linf,Modified MLP,1352.67
+Lax,u,Shock,Linf,Causal,1326.55
+Lax,u,Shock,Linf,RWF,1523.93
+Lax,u,Shock,Linf,Adaptive LR,1084.90
+Lax,u,Shock,Linf,Vanilla PINN,1318.13
+Lax,u,Rarefaction,L2,CI-PINN,124.42
+Lax,u,Rarefaction,L2,cvPINN,390.88
+Lax,u,Rarefaction,L2,IPINN,552.93
+Lax,u,Rarefaction,L2,Modified MLP,625.57
+Lax,u,Rarefaction,L2,Causal,349.88
+Lax,u,Rarefaction,L2,RWF,715.72
+Lax,u,Rarefaction,L2,Adaptive LR,559.44
+Lax,u,Rarefaction,L2,Vanilla PINN,920.95
+Lax,u,Rarefaction,L1,CI-PINN,57.73
+Lax,u,Rarefaction,L1,cvPINN,319.74
+Lax,u,Rarefaction,L1,IPINN,486.86
+Lax,u,Rarefaction,L1,Modified MLP,562.44
+Lax,u,Rarefaction,L1,Causal,264.66
+Lax,u,Rarefaction,L1,RWF,633.13
+Lax,u,Rarefaction,L1,Adaptive LR,541.40
+Lax,u,Rarefaction,L1,Vanilla PINN,879.62
+Lax,u,Rarefaction,Linf,CI-PINN,1457.08
+Lax,u,Rarefaction,Linf,cvPINN,1736.74
+Lax,u,Rarefaction,Linf,IPINN,1385.39
+Lax,u,Rarefaction,Linf,Modified MLP,1535.63
+Lax,u,Rarefaction,Linf,Causal,1326.55
+Lax,u,Rarefaction,Linf,RWF,1523.94
+Lax,u,Rarefaction,Linf,Adaptive LR,1084.90
+Lax,u,Rarefaction,Linf,Vanilla PINN,1318.11
+Lax,p,Global,L2,CI-PINN,70.24
+Lax,p,Global,L2,cvPINN,357.60
+Lax,p,Global,L2,IPINN,689.18
+Lax,p,Global,L2,Modified MLP,554.36
+Lax,p,Global,L2,Causal,642.40
+Lax,p,Global,L2,RWF,605.80
+Lax,p,Global,L2,Adaptive LR,493.73
+Lax,p,Global,L2,Vanilla PINN,1054.43
+Lax,p,Global,L1,CI-PINN,20.09
+Lax,p,Global,L1,cvPINN,177.78
+Lax,p,Global,L1,IPINN,495.92
+Lax,p,Global,L1,Modified MLP,349.94
+Lax,p,Global,L1,Causal,401.85
+Lax,p,Global,L1,RWF,354.85
+Lax,p,Global,L1,Adaptive LR,392.65
+Lax,p,Global,L1,Vanilla PINN,929.45
+Lax,p,Global,Linf,CI-PINN,1875.14
+Lax,p,Global,Linf,cvPINN,2184.09
+Lax,p,Global,Linf,IPINN,1703.83
+Lax,p,Global,Linf,Modified MLP,1908.40
+Lax,p,Global,Linf,Causal,1809.39
+Lax,p,Global,Linf,RWF,1900.42
+Lax,p,Global,Linf,Adaptive LR,2186.46
+Lax,p,Global,Linf,Vanilla PINN,2211.95
+Lax,p,Shock,L2,CI-PINN,146.60
+Lax,p,Shock,L2,cvPINN,643.03
+Lax,p,Shock,L2,IPINN,1090.38
+Lax,p,Shock,L2,Modified MLP,878.63
+Lax,p,Shock,L2,Causal,959.83
+Lax,p,Shock,L2,RWF,956.80
+Lax,p,Shock,L2,Adaptive LR,636.79
+Lax,p,Shock,L2,Vanilla PINN,1310.55
+Lax,p,Shock,L1,CI-PINN,40.79
+Lax,p,Shock,L1,cvPINN,355.99
+Lax,p,Shock,L1,IPINN,837.22
+Lax,p,Shock,L1,Modified MLP,682.19
+Lax,p,Shock,L1,Causal,651.30
+Lax,p,Shock,L1,RWF,718.03
+Lax,p,Shock,L1,Adaptive LR,522.61
+Lax,p,Shock,L1,Vanilla PINN,988.26
+Lax,p,Shock,Linf,CI-PINN,1875.14
+Lax,p,Shock,Linf,cvPINN,2184.09
+Lax,p,Shock,Linf,IPINN,1703.83
+Lax,p,Shock,Linf,Modified MLP,1908.40
+Lax,p,Shock,Linf,Causal,1809.39
+Lax,p,Shock,Linf,RWF,1900.42
+Lax,p,Shock,Linf,Adaptive LR,2186.46
+Lax,p,Shock,Linf,Vanilla PINN,2206.13
+Lax,p,Rarefaction,L2,CI-PINN,292.06
+Lax,p,Rarefaction,L2,cvPINN,427.99
+Lax,p,Rarefaction,L2,IPINN,436.28
+Lax,p,Rarefaction,L2,Modified MLP,875.24
+Lax,p,Rarefaction,L2,Causal,522.34
+Lax,p,Rarefaction,L2,RWF,1023.09
+Lax,p,Rarefaction,L2,Adaptive LR,737.43
+Lax,p,Rarefaction,L2,Vanilla PINN,1145.92
+Lax,p,Rarefaction,L1,CI-PINN,78.35
+Lax,p,Rarefaction,L1,cvPINN,381.29
+Lax,p,Rarefaction,L1,IPINN,336.09
+Lax,p,Rarefaction,L1,Modified MLP,793.96
+Lax,p,Rarefaction,L1,Causal,426.60
+Lax,p,Rarefaction,L1,RWF,916.22
+Lax,p,Rarefaction,L1,Adaptive LR,709.77
+Lax,p,Rarefaction,L1,Vanilla PINN,996.15
+Lax,p,Rarefaction,Linf,CI-PINN,1875.14
+Lax,p,Rarefaction,Linf,cvPINN,806.00
+Lax,p,Rarefaction,Linf,IPINN,1703.83
+Lax,p,Rarefaction,Linf,Modified MLP,1908.40
+Lax,p,Rarefaction,Linf,Causal,1809.39
+Lax,p,Rarefaction,Linf,RWF,1562.46
+Lax,p,Rarefaction,Linf,Adaptive LR,2186.46
+Lax,p,Rarefaction,Linf,Vanilla PINN,2211.95
+Lax,rho,Global,L2,CI-PINN,53.29
+Lax,rho,Global,L2,cvPINN,211.11
+Lax,rho,Global,L2,IPINN,1048.62
+Lax,rho,Global,L2,Modified MLP,204.26
+Lax,rho,Global,L2,Causal,271.12
+Lax,rho,Global,L2,RWF,215.17
+Lax,rho,Global,L2,Adaptive LR,204.25
+Lax,rho,Global,L2,Vanilla PINN,863.43
+Lax,rho,Global,L1,CI-PINN,12.17
+Lax,rho,Global,L1,cvPINN,90.19
+Lax,rho,Global,L1,IPINN,809.30
+Lax,rho,Global,L1,Modified MLP,101.65
+Lax,rho,Global,L1,Causal,161.48
+Lax,rho,Global,L1,RWF,110.34
+Lax,rho,Global,L1,Adaptive LR,95.09
+Lax,rho,Global,L1,Vanilla PINN,809.09
+Lax,rho,Global,Linf,CI-PINN,805.88
+Lax,rho,Global,Linf,cvPINN,970.89
+Lax,rho,Global,Linf,IPINN,3184.67
+Lax,rho,Global,Linf,Modified MLP,1069.27
+Lax,rho,Global,Linf,Causal,768.57
+Lax,rho,Global,Linf,RWF,1134.22
+Lax,rho,Global,Linf,Adaptive LR,895.44
+Lax,rho,Global,Linf,Vanilla PINN,1686.26
+Lax,rho,Shock,L2,CI-PINN,104.38
+Lax,rho,Shock,L2,cvPINN,383.28
+Lax,rho,Shock,L2,IPINN,1315.96
+Lax,rho,Shock,L2,Modified MLP,418.49
+Lax,rho,Shock,L2,Causal,429.95
+Lax,rho,Shock,L2,RWF,425.79
+Lax,rho,Shock,L2,Adaptive LR,406.13
+Lax,rho,Shock,L2,Vanilla PINN,1217.76
+Lax,rho,Shock,L1,CI-PINN,33.10
+Lax,rho,Shock,L1,cvPINN,237.16
+Lax,rho,Shock,L1,IPINN,408.67
+Lax,rho,Shock,L1,Modified MLP,255.95
+Lax,rho,Shock,L1,Causal,342.17
+Lax,rho,Shock,L1,RWF,289.67
+Lax,rho,Shock,L1,Adaptive LR,276.82
+Lax,rho,Shock,L1,Vanilla PINN,1149.17
+Lax,rho,Shock,Linf,CI-PINN,805.88
+Lax,rho,Shock,Linf,cvPINN,970.89
+Lax,rho,Shock,Linf,IPINN,3184.67
+Lax,rho,Shock,Linf,Modified MLP,1069.27
+Lax,rho,Shock,Linf,Causal,768.57
+Lax,rho,Shock,Linf,RWF,1134.22
+Lax,rho,Shock,Linf,Adaptive LR,895.44
+Lax,rho,Shock,Linf,Vanilla PINN,1686.26
+Lax,rho,Rarefaction,L2,CI-PINN,88.03
+Lax,rho,Rarefaction,L2,cvPINN,127.97
+Lax,rho,Rarefaction,L2,IPINN,607.86
+Lax,rho,Rarefaction,L2,Modified MLP,208.97
+Lax,rho,Rarefaction,L2,Causal,213.86
+Lax,rho,Rarefaction,L2,RWF,219.02
+Lax,rho,Rarefaction,L2,Adaptive LR,145.16
+Lax,rho,Rarefaction,L2,Vanilla PINN,646.05
+Lax,rho,Rarefaction,L1,CI-PINN,31.13
+Lax,rho,Rarefaction,L1,cvPINN,80.51
+Lax,rho,Rarefaction,L1,IPINN,105.17
+Lax,rho,Rarefaction,L1,Modified MLP,109.69
+Lax,rho,Rarefaction,L1,Causal,108.68
+Lax,rho,Rarefaction,L1,RWF,123.48
+Lax,rho,Rarefaction,L1,Adaptive LR,80.71
+Lax,rho,Rarefaction,L1,Vanilla PINN,631.93
+Lax,rho,Rarefaction,Linf,CI-PINN,805.88
+Lax,rho,Rarefaction,Linf,cvPINN,970.89
+Lax,rho,Rarefaction,Linf,IPINN,3184.67
+Lax,rho,Rarefaction,Linf,Modified MLP,1069.27
+Lax,rho,Rarefaction,Linf,Causal,768.57
+Lax,rho,Rarefaction,Linf,RWF,1134.22
+Lax,rho,Rarefaction,Linf,Adaptive LR,895.44
+Lax,rho,Rarefaction,Linf,Vanilla PINN,827.69

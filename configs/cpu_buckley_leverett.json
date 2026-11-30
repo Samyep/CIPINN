@@ -1,0 +1,67 @@
+{
+  "description": "Buckley-Leverett (M = 1/4), small enough for a CPU. Uses setting (iii): no strong-form term.",
+  "problem": {
+    "name": "buckley_leverett",
+    "M": 0.25,
+    "t_final": 0.8
+  },
+  "model": {
+    "architecture": "two_networks",
+    "state_hidden": [
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "potential_hidden": [
+      32,
+      32,
+      32,
+      32,
+      32
+    ]
+  },
+  "loss": {
+    "lambda_ibc": 1.0,
+    "lambda_phy": 1.0,
+    "lambda_cpl": 1.0,
+    "lambda_ent": 0.01,
+    "lambda_str": 0.0,
+    "mask_k": 1.0
+  },
+  "sampling": {
+    "n_collocation": 10000,
+    "n_initial": 300,
+    "n_boundary": 200,
+    "method": "lhs",
+    "include_ibc_in_collocation": true
+  },
+  "stages": [
+    {
+      "name": "adam",
+      "optimizer": "adam",
+      "steps": 1000,
+      "lr": 0.002
+    },
+    {
+      "name": "lbfgs",
+      "optimizer": "lbfgs",
+      "lr": 1.0,
+      "max_iter": 250,
+      "max_eval": 320,
+      "history_size": 50,
+      "tolerance_grad": 1e-07,
+      "tolerance_change": 2.220446049250313e-16,
+      "repeats": 16
+    }
+  ],
+  "evaluation": {
+    "grid": {
+      "nt": 81,
+      "nx": 255
+    }
+  },
+  "log_every": 250,
+  "seed": 0
+}

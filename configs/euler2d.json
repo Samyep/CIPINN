@@ -1,0 +1,78 @@
+{
+  "description": "2D Euler four-quadrant Riemann problem on [0, 1]^2. Full size: needs a large GPU.",
+  "problem": {
+    "name": "euler2d",
+    "t_final": 0.2
+  },
+  "model": {
+    "architecture": "two_networks",
+    "state_hidden": [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ],
+    "potential_hidden": [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ],
+    "activation": "tanh",
+    "normalize_inputs": false
+  },
+  "loss": {
+    "lambda_ibc": 10.0,
+    "lambda_phy": 2.0,
+    "lambda_cpl": 1.0,
+    "lambda_ent": 0.0001,
+    "lambda_str": 1.0,
+    "mask_k": 1.0,
+    "gate_integral": true,
+    "entropy_norm": "abs"
+  },
+  "sampling": {
+    "n_collocation": 700000,
+    "n_initial": 20000,
+    "n_boundary": 0,
+    "method": "lhs"
+  },
+  "stages": [
+    {
+      "name": "adam",
+      "optimizer": "adam",
+      "steps": 6000,
+      "lr": 0.0005
+    },
+    {
+      "name": "lbfgs",
+      "optimizer": "lbfgs",
+      "lr": 0.5,
+      "max_iter": 20,
+      "max_eval": 25,
+      "history_size": 100,
+      "tolerance_grad": 1e-07,
+      "tolerance_change": 1e-09,
+      "line_search_fn": null,
+      "repeats": 1000
+    }
+  ],
+  "evaluation": {
+    "grid": {
+      "nt": 11,
+      "nx": 256
+    }
+  },
+  "log_every": 100,
+  "seed": 123
+}

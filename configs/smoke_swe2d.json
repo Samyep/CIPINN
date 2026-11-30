@@ -1,0 +1,51 @@
+{
+  "description": "Pipeline check on the 2D shallow-water dam break.",
+  "problem": {
+    "name": "swe2d",
+    "g": 1.0,
+    "t_final": 0.3
+  },
+  "model": {
+    "architecture": "two_networks",
+    "state_hidden": [
+      24,
+      24,
+      24
+    ],
+    "potential_hidden": [
+      24,
+      24,
+      24
+    ]
+  },
+  "loss": {
+    "lambda_ibc": 10.0,
+    "lambda_phy": 1.0,
+    "lambda_cpl": 1.0,
+    "lambda_ent": 0.001,
+    "lambda_str": 0.1,
+    "mask_k": 1.0
+  },
+  "sampling": {
+    "n_collocation": 3000,
+    "n_initial": 1000,
+    "n_boundary": 0,
+    "method": "lhs"
+  },
+  "stages": [
+    {
+      "name": "adam",
+      "optimizer": "adam",
+      "steps": 300,
+      "lr": 0.002
+    }
+  ],
+  "evaluation": {
+    "grid": {
+      "nt": 4,
+      "nx": 48
+    }
+  },
+  "log_every": 50,
+  "seed": 0
+}

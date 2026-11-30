@@ -1,0 +1,64 @@
+benchmark,variable,setting,metric,value
+Buckley-Leverett,u,iv,L2,45.65
+Buckley-Leverett,u,iv,L1,15.42
+Buckley-Leverett,u,iv,Linf,473.54
+Buckley-Leverett,u,iii,L2,60.43
+Buckley-Leverett,u,iii,L1,17.06
+Buckley-Leverett,u,iii,Linf,509.70
+Buckley-Leverett,u,ii,L2,227.23
+Buckley-Leverett,u,ii,L1,122.09
+Buckley-Leverett,u,ii,Linf,543.94
+SWE 2D,h,iv,L2,26.10
+SWE 2D,h,iv,L1,9.18
+SWE 2D,h,iv,Linf,981.00
+SWE 2D,h,iii,L2,39.91
+SWE 2D,h,iii,L1,31.37
+SWE 2D,h,iii,Linf,803.04
+SWE 2D,h,ii,L2,194.64
+SWE 2D,h,ii,L1,129.79
+SWE 2D,h,ii,Linf,897.75
+SWE 2D,u,iv,L2,16.37
+SWE 2D,u,iv,L1,5.37
+SWE 2D,u,iv,Linf,223.04
+SWE 2D,u,iii,L2,38.43
+SWE 2D,u,iii,L1,16.33
+SWE 2D,u,iii,Linf,203.87
+SWE 2D,u,ii,L2,164.62
+SWE 2D,u,ii,L1,106.58
+SWE 2D,u,ii,Linf,411.48
+SWE 2D,v,iv,L2,16.25
+SWE 2D,v,iv,L1,5.52
+SWE 2D,v,iv,Linf,185.42
+SWE 2D,v,iii,L2,40.84
+SWE 2D,v,iii,L1,22.68
+SWE 2D,v,iii,Linf,223.40
+SWE 2D,v,ii,L2,160.56
+SWE 2D,v,ii,L1,104.18
+SWE 2D,v,ii,Linf,417.96
+Lax,u,iv,L2,66.23
+Lax,u,iv,L1,26.12
+Lax,u,iv,Linf,1252.61
+Lax,u,iii,L2,61.72
+Lax,u,iii,L1,25.71
+Lax,u,iii,Linf,1561.38
+Lax,u,ii,L2,229.75
+Lax,u,ii,L1,123.63
+Lax,u,ii,Linf,1642.98
+Lax,p,iv,L2,93.42
+Lax,p,iv,L1,31.49
+Lax,p,iv,Linf,1873.45
+Lax,p,iii,L2,100.93
+Lax,p,iii,L1,33.99
+Lax,p,iii,Linf,1897.29
+Lax,p,ii,L2,277.48
+Lax,p,ii,L1,145.63
+Lax,p,ii,Linf,1905.99
+Lax,rho,iv,L2,58.77
+Lax,rho,iv,L1,13.04
+Lax,rho,iv,Linf,814.08
+Lax,rho,iii,L2,55.32
+Lax,rho,iii,L1,12.58
+Lax,rho,iii,Linf,804.28
+Lax,rho,ii,L2,141.67
+Lax,rho,ii,L1,66.40
+Lax,rho,ii,Linf,826.55

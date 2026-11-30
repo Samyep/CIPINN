@@ -1,0 +1,43 @@
+benchmark,variable,region,metric,method,value
+Euler 2D Riemann,rho,Global,L2,CI-PINN,82.46
+Euler 2D Riemann,rho,Global,L2,cvPINN,99.55
+Euler 2D Riemann,rho,Global,L1,CI-PINN,25.76
+Euler 2D Riemann,rho,Global,L1,cvPINN,42.47
+Euler 2D Riemann,rho,Global,Linf,CI-PINN,1964.00
+Euler 2D Riemann,rho,Global,Linf,cvPINN,2019.33
+Euler 2D Riemann,u,Global,L2,CI-PINN,54.59
+Euler 2D Riemann,u,Global,L2,cvPINN,53.29
+Euler 2D Riemann,u,Global,L1,CI-PINN,14.13
+Euler 2D Riemann,u,Global,L1,cvPINN,19.41
+Euler 2D Riemann,u,Global,Linf,CI-PINN,997.63
+Euler 2D Riemann,u,Global,Linf,cvPINN,1235.11
+Euler 2D Riemann,v,Global,L2,CI-PINN,47.64
+Euler 2D Riemann,v,Global,L2,cvPINN,47.33
+Euler 2D Riemann,v,Global,L1,CI-PINN,13.75
+Euler 2D Riemann,v,Global,L1,cvPINN,20.85
+Euler 2D Riemann,v,Global,Linf,CI-PINN,874.52
+Euler 2D Riemann,v,Global,Linf,cvPINN,602.83
+Euler 2D Riemann,p,Global,L2,CI-PINN,16.12
+Euler 2D Riemann,p,Global,L2,cvPINN,29.50
+Euler 2D Riemann,p,Global,L1,CI-PINN,9.54
+Euler 2D Riemann,p,Global,L1,cvPINN,17.66
+Euler 2D Riemann,p,Global,Linf,CI-PINN,238.25
+Euler 2D Riemann,p,Global,Linf,cvPINN,496.03
+SWE 2D,h,Global,L2,CI-PINN,26.10
+SWE 2D,h,Global,L2,cvPINN,225.81
+SWE 2D,h,Global,L1,CI-PINN,9.181
+SWE 2D,h,Global,L1,cvPINN,127.875
+SWE 2D,h,Global,Linf,CI-PINN,981.002
+SWE 2D,h,Global,Linf,cvPINN,1063.928
+SWE 2D,u,Global,L2,CI-PINN,16.37
+SWE 2D,u,Global,L2,cvPINN,154.01
+SWE 2D,u,Global,L1,CI-PINN,5.365
+SWE 2D,u,Global,L1,cvPINN,79.312
+SWE 2D,u,Global,Linf,CI-PINN,223.043
+SWE 2D,u,Global,Linf,cvPINN,566.177
+SWE 2D,v,Global,L2,CI-PINN,16.25
+SWE 2D,v,Global,L2,cvPINN,152.97
+SWE 2D,v,Global,L1,CI-PINN,5.522
+SWE 2D,v,Global,L1,cvPINN,77.358
+SWE 2D,v,Global,Linf,CI-PINN,185.416
+SWE 2D,v,Global,Linf,cvPINN,566.113

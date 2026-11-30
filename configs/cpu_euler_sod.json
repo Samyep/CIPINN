@@ -1,0 +1,66 @@
+{
+  "description": "Sod-type shock tube, small enough for a CPU. No strong-form term.",
+  "problem": {
+    "name": "euler1d",
+    "case": "sod"
+  },
+  "model": {
+    "architecture": "two_networks",
+    "state_hidden": [
+      48,
+      48,
+      48,
+      48,
+      48
+    ],
+    "potential_hidden": [
+      48,
+      48,
+      48,
+      48,
+      48
+    ]
+  },
+  "loss": {
+    "lambda_ibc": 1.0,
+    "lambda_phy": 2.0,
+    "lambda_cpl": 2.0,
+    "lambda_ent": 3.0,
+    "lambda_str": 0.0
+  },
+  "sampling": {
+    "n_collocation": 10000,
+    "n_initial": 400,
+    "n_boundary": 100,
+    "method": "lhs",
+    "include_ibc_in_collocation": true
+  },
+  "stages": [
+    {
+      "name": "adam",
+      "optimizer": "adam",
+      "steps": 1000,
+      "lr": 0.002
+    },
+    {
+      "name": "lbfgs",
+      "optimizer": "lbfgs",
+      "lr": 1.0,
+      "max_iter": 4000,
+      "max_eval": 5000,
+      "history_size": 50,
+      "tolerance_grad": 1e-07,
+      "tolerance_change": 2.220446049250313e-16
+    }
+  ],
+  "evaluation": {
+    "grid": {
+      "nx": 500
+    },
+    "contact_variables": [
+      "rho"
+    ]
+  },
+  "log_every": 250,
+  "seed": 0
+}

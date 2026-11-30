@@ -1,0 +1,145 @@
+benchmark,variable,region,metric,method,value
+Burgers,u,Global,L2,CI-PINN,47.04
+Burgers,u,Global,L2,cvPINN,96.15
+Burgers,u,Global,L2,IPINN,153.23
+Burgers,u,Global,L2,Modified MLP,120.62
+Burgers,u,Global,L2,Causal,282.44
+Burgers,u,Global,L2,RWF,131.00
+Burgers,u,Global,L2,Adaptive LR,146.20
+Burgers,u,Global,L2,Vanilla PINN,123.87
+Burgers,u,Global,L1,CI-PINN,7.55
+Burgers,u,Global,L1,cvPINN,18.18
+Burgers,u,Global,L1,IPINN,65.39
+Burgers,u,Global,L1,Modified MLP,54.59
+Burgers,u,Global,L1,Causal,109.26
+Burgers,u,Global,L1,RWF,58.74
+Burgers,u,Global,L1,Adaptive LR,71.94
+Burgers,u,Global,L1,Vanilla PINN,56.58
+Burgers,u,Global,Linf,CI-PINN,1012.71
+Burgers,u,Global,Linf,cvPINN,997.44
+Burgers,u,Global,Linf,IPINN,1594.20
+Burgers,u,Global,Linf,Modified MLP,750.43
+Burgers,u,Global,Linf,Causal,1268.73
+Burgers,u,Global,Linf,RWF,875.97
+Burgers,u,Global,Linf,Adaptive LR,497.03
+Burgers,u,Global,Linf,Vanilla PINN,915.87
+Burgers,u,Shock,L2,CI-PINN,103.67
+Burgers,u,Shock,L2,cvPINN,211.89
+Burgers,u,Shock,L2,IPINN,166.24
+Burgers,u,Shock,L2,Modified MLP,258.13
+Burgers,u,Shock,L2,Causal,561.66
+Burgers,u,Shock,L2,RWF,280.65
+Burgers,u,Shock,L2,Adaptive LR,307.54
+Burgers,u,Shock,L2,Vanilla PINN,266.31
+Burgers,u,Shock,L1,CI-PINN,21.26
+Burgers,u,Shock,L1,cvPINN,62.34
+Burgers,u,Shock,L1,IPINN,39.80
+Burgers,u,Shock,L1,Modified MLP,217.81
+Burgers,u,Shock,L1,Causal,325.96
+Burgers,u,Shock,L1,RWF,232.72
+Burgers,u,Shock,L1,Adaptive LR,265.51
+Burgers,u,Shock,L1,Vanilla PINN,222.87
+Burgers,u,Shock,Linf,CI-PINN,1012.71
+Burgers,u,Shock,Linf,cvPINN,997.44
+Burgers,u,Shock,Linf,IPINN,1594.20
+Burgers,u,Shock,Linf,Modified MLP,750.43
+Burgers,u,Shock,Linf,Causal,1262.88
+Burgers,u,Shock,Linf,RWF,875.97
+Burgers,u,Shock,Linf,Adaptive LR,497.03
+Burgers,u,Shock,Linf,Vanilla PINN,915.87
+Burgers,u,Rarefaction,L2,CI-PINN,25.47
+Burgers,u,Rarefaction,L2,cvPINN,60.45
+Burgers,u,Rarefaction,L2,IPINN,225.02
+Burgers,u,Rarefaction,L2,Modified MLP,7.40
+Burgers,u,Rarefaction,L2,Causal,112.72
+Burgers,u,Rarefaction,L2,RWF,37.09
+Burgers,u,Rarefaction,L2,Adaptive LR,22.34
+Burgers,u,Rarefaction,L2,Vanilla PINN,18.92
+Burgers,u,Rarefaction,L1,CI-PINN,10.95
+Burgers,u,Rarefaction,L1,cvPINN,19.54
+Burgers,u,Rarefaction,L1,IPINN,159.59
+Burgers,u,Rarefaction,L1,Modified MLP,3.62
+Burgers,u,Rarefaction,L1,Causal,99.60
+Burgers,u,Rarefaction,L1,RWF,5.91
+Burgers,u,Rarefaction,L1,Adaptive LR,14.89
+Burgers,u,Rarefaction,L1,Vanilla PINN,7.45
+Burgers,u,Rarefaction,Linf,CI-PINN,1012.71
+Burgers,u,Rarefaction,Linf,cvPINN,997.44
+Burgers,u,Rarefaction,Linf,IPINN,1000.35
+Burgers,u,Rarefaction,Linf,Modified MLP,390.70
+Burgers,u,Rarefaction,Linf,Causal,215.62
+Burgers,u,Rarefaction,Linf,RWF,875.97
+Burgers,u,Rarefaction,Linf,Adaptive LR,374.24
+Burgers,u,Rarefaction,Linf,Vanilla PINN,915.87
+Buckley-Leverett,u,Global,L2,CI-PINN,17.15
+Buckley-Leverett,u,Global,L2,cvPINN,83.02
+Buckley-Leverett,u,Global,L2,IPINN,239.59
+Buckley-Leverett,u,Global,L2,Modified MLP,149.87
+Buckley-Leverett,u,Global,L2,Causal,69.51
+Buckley-Leverett,u,Global,L2,RWF,138.67
+Buckley-Leverett,u,Global,L2,Adaptive LR,118.75
+Buckley-Leverett,u,Global,L2,Vanilla PINN,147.83
+Buckley-Leverett,u,Global,L1,CI-PINN,6.76
+Buckley-Leverett,u,Global,L1,cvPINN,26.76
+Buckley-Leverett,u,Global,L1,IPINN,133.14
+Buckley-Leverett,u,Global,L1,Modified MLP,80.28
+Buckley-Leverett,u,Global,L1,Causal,35.96
+Buckley-Leverett,u,Global,L1,RWF,64.16
+Buckley-Leverett,u,Global,L1,Adaptive LR,60.65
+Buckley-Leverett,u,Global,L1,Vanilla PINN,78.17
+Buckley-Leverett,u,Global,Linf,CI-PINN,444.08
+Buckley-Leverett,u,Global,Linf,cvPINN,794.39
+Buckley-Leverett,u,Global,Linf,IPINN,1479.38
+Buckley-Leverett,u,Global,Linf,Modified MLP,445.39
+Buckley-Leverett,u,Global,Linf,Causal,697.07
+Buckley-Leverett,u,Global,Linf,RWF,447.82
+Buckley-Leverett,u,Global,Linf,Adaptive LR,440.21
+Buckley-Leverett,u,Global,Linf,Vanilla PINN,451.45
+Buckley-Leverett,u,Shock,L2,CI-PINN,28.64
+Buckley-Leverett,u,Shock,L2,cvPINN,181.74
+Buckley-Leverett,u,Shock,L2,IPINN,337.91
+Buckley-Leverett,u,Shock,L2,Modified MLP,263.95
+Buckley-Leverett,u,Shock,L2,Causal,131.11
+Buckley-Leverett,u,Shock,L2,RWF,260.39
+Buckley-Leverett,u,Shock,L2,Adaptive LR,235.03
+Buckley-Leverett,u,Shock,L2,Vanilla PINN,261.74
+Buckley-Leverett,u,Shock,L1,CI-PINN,8.52
+Buckley-Leverett,u,Shock,L1,cvPINN,91.77
+Buckley-Leverett,u,Shock,L1,IPINN,227.89
+Buckley-Leverett,u,Shock,L1,Modified MLP,182.55
+Buckley-Leverett,u,Shock,L1,Causal,94.32
+Buckley-Leverett,u,Shock,L1,RWF,180.45
+Buckley-Leverett,u,Shock,L1,Adaptive LR,163.71
+Buckley-Leverett,u,Shock,L1,Vanilla PINN,180.62
+Buckley-Leverett,u,Shock,Linf,CI-PINN,444.08
+Buckley-Leverett,u,Shock,Linf,cvPINN,794.39
+Buckley-Leverett,u,Shock,Linf,IPINN,1479.38
+Buckley-Leverett,u,Shock,Linf,Modified MLP,445.39
+Buckley-Leverett,u,Shock,Linf,Causal,697.07
+Buckley-Leverett,u,Shock,Linf,RWF,447.82
+Buckley-Leverett,u,Shock,Linf,Adaptive LR,440.21
+Buckley-Leverett,u,Shock,Linf,Vanilla PINN,451.45
+Buckley-Leverett,u,Rarefaction,L2,CI-PINN,25.07
+Buckley-Leverett,u,Rarefaction,L2,cvPINN,42.75
+Buckley-Leverett,u,Rarefaction,L2,IPINN,420.00
+Buckley-Leverett,u,Rarefaction,L2,Modified MLP,4.32
+Buckley-Leverett,u,Rarefaction,L2,Causal,70.88
+Buckley-Leverett,u,Rarefaction,L2,RWF,7.13
+Buckley-Leverett,u,Rarefaction,L2,Adaptive LR,16.95
+Buckley-Leverett,u,Rarefaction,L2,Vanilla PINN,5.68
+Buckley-Leverett,u,Rarefaction,L1,CI-PINN,22.52
+Buckley-Leverett,u,Rarefaction,L1,cvPINN,21.56
+Buckley-Leverett,u,Rarefaction,L1,IPINN,396.93
+Buckley-Leverett,u,Rarefaction,L1,Modified MLP,2.24
+Buckley-Leverett,u,Rarefaction,L1,Causal,61.84
+Buckley-Leverett,u,Rarefaction,L1,RWF,3.85
+Buckley-Leverett,u,Rarefaction,L1,Adaptive LR,10.96
+Buckley-Leverett,u,Rarefaction,L1,Vanilla PINN,4.41
+Buckley-Leverett,u,Rarefaction,Linf,CI-PINN,57.16
+Buckley-Leverett,u,Rarefaction,Linf,cvPINN,794.39
+Buckley-Leverett,u,Rarefaction,Linf,IPINN,1479.38
+Buckley-Leverett,u,Rarefaction,Linf,Modified MLP,71.89
+Buckley-Leverett,u,Rarefaction,Linf,Causal,304.96
+Buckley-Leverett,u,Rarefaction,Linf,RWF,171.17
+Buckley-Leverett,u,Rarefaction,Linf,Adaptive LR,128.16
+Buckley-Leverett,u,Rarefaction,Linf,Vanilla PINN,62.54

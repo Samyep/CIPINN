@@ -1,0 +1,83 @@
+{
+  "description": "1D Euler equations, Sod-type shock tube (3, 0, 3) | (1, 0, 1). Starts with a short L-BFGS warm-up without the entropy term.",
+  "problem": {
+    "name": "euler1d",
+    "case": "sod"
+  },
+  "model": {
+    "architecture": "two_networks",
+    "state_hidden": [
+      20,
+      40,
+      80,
+      80,
+      80,
+      40,
+      20
+    ],
+    "potential_hidden": [
+      20,
+      40,
+      80,
+      80,
+      80,
+      40,
+      20
+    ],
+    "activation": "tanh",
+    "normalize_inputs": false
+  },
+  "loss": {
+    "lambda_ibc": 1.0,
+    "lambda_phy": 2.0,
+    "lambda_cpl": 2.0,
+    "lambda_ent": 3.0,
+    "lambda_str": 0.0
+  },
+  "sampling": {
+    "n_collocation": 50000,
+    "n_initial": 340,
+    "n_boundary": 160,
+    "method": "lhs",
+    "include_ibc_in_collocation": true
+  },
+  "stages": [
+    {
+      "name": "warmup",
+      "optimizer": "lbfgs",
+      "lr": 1.0,
+      "max_iter": 200,
+      "max_eval": 200,
+      "history_size": 10,
+      "tolerance_grad": 1e-05,
+      "tolerance_change": 2.220446049250313e-16,
+      "line_search_fn": "strong_wolfe",
+      "loss": {
+        "lambda_phy": 1.0,
+        "lambda_cpl": 1.0,
+        "lambda_ent": 0.0
+      }
+    },
+    {
+      "name": "lbfgs",
+      "optimizer": "lbfgs",
+      "lr": 1.0,
+      "max_iter": 50000,
+      "max_eval": 50000,
+      "history_size": 50,
+      "tolerance_grad": 1e-05,
+      "tolerance_change": 2.220446049250313e-16,
+      "line_search_fn": "strong_wolfe"
+    }
+  ],
+  "evaluation": {
+    "grid": {
+      "nx": 500
+    },
+    "contact_variables": [
+      "rho"
+    ]
+  },
+  "log_every": 200,
+  "seed": 0
+}

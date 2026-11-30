@@ -1,0 +1,7 @@
+benchmark,method,peak_memory_mb,seconds_per_iteration
+Buckley-Leverett,CI-PINN,553.57,0.0320
+Buckley-Leverett,Vanilla PINN,299.10,0.0110
+Lax,CI-PINN,3084.87,0.0670
+Lax,Vanilla PINN,2444.75,0.0286
+SWE 2D,CI-PINN,33777.51,0.3445
+SWE 2D,Vanilla PINN,32487.83,0.3426

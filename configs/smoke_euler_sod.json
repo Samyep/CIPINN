@@ -1,0 +1,63 @@
+{
+  "description": "Pipeline check on the Sod-type tube.",
+  "problem": {
+    "name": "euler1d",
+    "case": "sod"
+  },
+  "model": {
+    "architecture": "two_networks",
+    "state_hidden": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "potential_hidden": [
+      32,
+      32,
+      32,
+      32
+    ]
+  },
+  "loss": {
+    "lambda_ibc": 1.0,
+    "lambda_phy": 2.0,
+    "lambda_cpl": 2.0,
+    "lambda_ent": 3.0,
+    "lambda_str": 0.0
+  },
+  "sampling": {
+    "n_collocation": 4000,
+    "n_initial": 300,
+    "n_boundary": 100,
+    "method": "lhs",
+    "include_ibc_in_collocation": true
+  },
+  "stages": [
+    {
+      "name": "adam",
+      "optimizer": "adam",
+      "steps": 500,
+      "lr": 0.002
+    },
+    {
+      "name": "lbfgs",
+      "optimizer": "lbfgs",
+      "lr": 1.0,
+      "max_iter": 500,
+      "history_size": 50,
+      "tolerance_grad": 1e-07,
+      "tolerance_change": 2.220446049250313e-16
+    }
+  ],
+  "evaluation": {
+    "grid": {
+      "nx": 500
+    },
+    "contact_variables": [
+      "rho"
+    ]
+  },
+  "log_every": 100,
+  "seed": 0
+}
